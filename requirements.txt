@@ -1,0 +1,8 @@
+# Python dependencies
+toml>=0.10.2
+
+# System requirements (not installed via pip):
+# - git (for cloning repositories)
+# - cargo (Rust package manager)
+# - cargo-expand (install with: cargo install cargo-expand)
+

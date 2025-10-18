@@ -1,0 +1,19 @@
+# Generated expanded files
+*_expanded.rs
+*_expanded.txt
+cc_summary_table.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+ENV/
